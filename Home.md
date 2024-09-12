@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/ac5074d0-bd0d-4645-8fe6-c505068481cc" />
+  <img title="Connected Factory Exchange CFX IPC-2591" src="https://github.com/user-attachments/assets/ac5074d0-bd0d-4645-8fe6-c505068481cc" />
 </p>
 
 ### What is CFX-2591
