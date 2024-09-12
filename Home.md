@@ -10,3 +10,14 @@ CFX-2591, the Connected Factory Exchange, is a implementation of open industry s
 * You will need to setup a **Exchange** know as a **Publish Channel** and a **Queue** known as a **Subscribe Channel**
 * The Extension defaults are: Exchange: `/exchange/cfx` Queue: `/queue/cfxqueue` (RabbitMQ Syntax)
 * Note: Within [RabbitMQ](https://www.rabbitmq.com/) these are just know as **cfx** and **cfxqueue**
+
+### MultiPlug.Ext.CFX
+
+MultiPlug.Ext.CFX.dll is a .NET [MultiPlug](https://www.multiplug.app/) Extension facilitating the connection of MultiPlug Events to CFX Messages and back again.
+
+#### Can I use MultiPlug.Ext.CFX.dll in my own bespoke software?
+* No. The .dll is an Extension of MultiPlug Edge Computing Platform and not a software development library. 
+
+#### Who Maintains this Extension?
+[4IR.UK British Systems](https://www.4ir.uk/) has created this extension for their own use but predicts it will be beneficial for the SMTA community. 
+
