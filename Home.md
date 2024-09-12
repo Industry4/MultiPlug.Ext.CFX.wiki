@@ -3,7 +3,7 @@
 </p>
 
 ### What is CFX-2591
-CFX-2591, the Connected Factory Exchange, is a implementation of open industry standard [IPC-2591](https://www.ipc.org/ipc-cfx). CFX-2591 uses AMQP 1.0 and data is encoded into JSON. Data is sent using both **publish/subscribe** (broadcast) and **request/response** (point to point) communication patterns.
+CFX-2591, the Connected Factory Exchange, is a implementation of open industry standard [IPC-2591](https://www.ipc.org/ipc-cfx). CFX-2591 uses AMQP 1.0 and data is encoded into JSON. Data is sent using both **publish/subscribe** (broadcast) and **request/response** (point to point) communication patterns. An [Software development kit (SDK) is available](https://www.ipc.org/ipc-cfx-sdk-and-software-developer-resources).
 
 ### Broker Setup
 * [Follow the Tutorial on the CFX website](https://www.ipc.org/ipc-cfx-amqp-version-10-guide)
